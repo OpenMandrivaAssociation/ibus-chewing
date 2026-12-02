@@ -1,10 +1,10 @@
 Summary:	ibus - Chinese chewing engine
 Name:		ibus-chewing
 Version:	1.4.7
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		System/Internationalization
-Url:		https://code.google.com/p/ibus/
+Url:		https://codeberg.org/chewing/ibus-chewing/
 Source0:	http://ibus.googlecode.com/files/%{name}-%{version}-Source.tar.gz
 Source1:	https://fedorahosted.org/releases/c/m/cmake-fedora/cmake-fedora-modules-only-latest.tar.gz
 BuildRequires:	cmake
